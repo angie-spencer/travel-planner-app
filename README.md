@@ -1,7 +1,5 @@
 # Travel Planner (Android MVP)
 
-**Standalone project** — keep this folder outside any other app repo (for example `~/Documents/Sites/TravelPlanner`). In Android Studio use **File → Open** and select this directory as the project root.
-
 A local-only travel idea organizer: trips → cities → saved place cards with links, images, notes, and tags. Built with **Kotlin**, **Jetpack Compose**, **Material 3**, **Room**, **Navigation Compose**, **Coil**, and **Coroutines/Flow**.
 
 ## Architecture
