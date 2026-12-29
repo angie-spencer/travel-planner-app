@@ -34,5 +34,3 @@ cd TravelPlanner
 ## Seed data
 
 On first launch, if the database has no trips, `TravelRepository.seedIfEmpty()` inserts a demo **Chicago June Trip** with **Chicago** and **Madison** cities and sample place cards (Lou Malnati’s, Riverwalk, Skydeck, etc.) with Unsplash image URLs.
-# trip-planner-app
-# travel-planner-app
